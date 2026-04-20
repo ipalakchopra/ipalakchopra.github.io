@@ -42,6 +42,22 @@
       "endDate": "2024-07-31",
       "summary": "Developing solutions for LLM application security and open-source security operations for educational organizations.",
       "highlights": ["Security Operations, LLM application security"]
+    },
+    {
+      "name": "IIT Bombay Trust Lab",
+      "position": "Project Intern",
+      "startDate": "2023-10-15",
+      "endDate": "2024-05-31",
+      "summary": "Architecting an open-source SIEM using ELK, Apache Kafka, etc., analysing Wazuh.",
+      "highlights": ["Security Operations, NIDS"]
+    },
+    {
+      "name": "DeepCytes",
+      "position": "Digital Forensics Team Leader",
+      "startDate": "2022-07-01",
+      "endDate": "2023-01-31",
+      "summary": "Analysing digital evidences, proposing a framework of tools to assist efficient digital investigation with Hive, GRR, Sherloq, etc.",
+      "highlights": ["Digital Forensics"]
     }
   ],
   "education": [
