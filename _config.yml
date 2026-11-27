@@ -171,7 +171,7 @@ kramdown:
       start_line: 1
 
 # Includes & excludes
-include: ["_pages", "_scripts"]
+include: ["_pages", "_scripts","_news"]
 exclude:
   - bin/
   - CONTRIBUTING.md
@@ -192,7 +192,7 @@ exclude:
   - README.md
   - readme_preview/
   - vendor
-  - _news/announcement_*.md
+  # - _news/announcement_*.md
   - _pages/blog.md
   - _posts/
   - assets/jupyter/blog.ipynb
