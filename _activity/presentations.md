@@ -10,18 +10,20 @@ list:
     event: "IITB CSE RISC 2025"
     date: 2025-03
     description: "Presented a FOSS-based SOC architecture deployed in IITB with integration of regression models, isolation forest, LLMs, etc."
-    link: "https://www.cse.iitb.ac.in/~risc/2025/"
+    url: "https://www.cse.iitb.ac.in/~risc/2025/"
+    link_label: "Site"
 
   - title: "FOSS-based SOC"
     event: "Trust Summit 2024"
     date: 2024-10
     description: "Presented a FOSS-based SOC architecture deployed in IITB."
-    link: "https://trustlab.iitb.ac.in/trust-matters-2024-november-building-digital-trust-together-highlights-from-trust-summit-2024"
+    url: "https://trustlab.iitb.ac.in/trust-matters-2024-november-building-digital-trust-together-highlights-from-trust-summit-2024"
+    link_label: "Article"
 
   - title: "Network Intrusion Detection System using ELK and Suricata"
     event: "FOSSMeet 2024"
     date: 2024-03
     description: "Presented a working NIDS using ELK and Suricata. Discusses commonly used open-source tools in SOC infrastructures."
-    link: "https://nitc.ac.in/news-and-events/nit-calicut-hosts-the-17th-edition-of-fossmeet"
-
+    url: "https://nitc.ac.in/news-and-events/nit-calicut-hosts-the-17th-edition-of-fossmeet"
+    link_label: "Article"
 ---

@@ -23,3 +23,63 @@ $max-content-width: {{ site.max_width }};
   "tabler-icons/tabler-icons-filled.scss",
   "tabler-icons/tabler-icons-outline.scss"
 ;
+/* Activities page */
+
+.activities-section {
+  margin-top: 2.5rem;
+  margin-bottom: 3rem;
+
+  h2 {
+    font-size: 1.65rem;
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 1px solid var(--global-divider-color);
+  }
+}
+
+
+.activity-meta {
+  font-size: 0.85rem;
+  color: var(--global-text-color-light);
+  margin-bottom: 0.5rem;
+}
+
+.activity-link {
+  display: inline-block;
+  margin-top: 0.3rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.activity-entry {
+  padding: 1.1rem 1.25rem;
+  margin-bottom: 1rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 8px;
+
+  .activity-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin: 0 0 0.45rem;
+    color: var(--global-text-color);
+  }
+
+  .activity-event {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--global-theme-color);
+    margin-bottom: 0.2rem;
+  }
+
+  .activity-date {
+    font-size: 0.85rem;
+    color: var(--global-text-color-light);
+    margin-bottom: 0.7rem;
+  }
+
+  p {
+    line-height: 1.6;
+    margin: 0.5rem 0;
+  }
+}

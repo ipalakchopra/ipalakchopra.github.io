@@ -5,11 +5,13 @@ list:
     organization: "ACM ASIACCS 2026"
     date: 2026-06
     description: "Assisted registration desk."
-    link: "https://asiaccs2026.cse.iitkgp.ac.in/"
+    url: "https://asiaccs2026.cse.iitkgp.ac.in/"
+    link_label: "Site"
 
   - title: "Volunteer"
     organization: "Ethereum Cypherpunk Congress Mumbai"
     date: 2026-11
     description: "Didn't do much volunteering work to be honest."
-    link: "https://congress.web3privacy.info/"
+    url: "https://congress.web3privacy.info/"
+    link_label: "Site"
 ---
