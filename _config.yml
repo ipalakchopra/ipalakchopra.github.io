@@ -149,9 +149,11 @@ collections:
   news:
     defaults:
       layout: post
-    output: true
+    output: false
   projects:
     output: true
+  activity:
+    output: false
 
 # -----------------------------------------------------------------------------
 # Jekyll settings
@@ -171,7 +173,7 @@ kramdown:
       start_line: 1
 
 # Includes & excludes
-include: ["_pages", "_scripts","_news"]
+include: ["_pages", "_scripts"]
 exclude:
   - bin/
   - CONTRIBUTING.md
@@ -192,7 +194,7 @@ exclude:
   - README.md
   - readme_preview/
   - vendor
-  # - _news/announcement_*.md
+  - _news/announcement_*.md
   - _pages/blog.md
   - _posts/
   - assets/jupyter/blog.ipynb

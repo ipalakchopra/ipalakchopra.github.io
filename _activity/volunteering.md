@@ -1,0 +1,15 @@
+---
+title: Volunteering
+list:
+  - title: "Conference Volunteer"
+    organization: "ACM ASIACCS 2026"
+    date: 2026-06
+    description: "Assisted registration desk."
+    link: "https://asiaccs2026.cse.iitkgp.ac.in/"
+
+  - title: "Volunteer"
+    organization: "Ethereum Cypherpunk Congress Mumbai"
+    date: 2026-11
+    description: "Didn't do much volunteering work to be honest."
+    link: "https://congress.web3privacy.info/"
+---
