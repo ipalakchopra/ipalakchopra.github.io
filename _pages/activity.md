@@ -14,8 +14,8 @@ nav_order: 3
 
   {% for item in presentations.list %}
     <article class="activity-entry">
-      <h3>{{ item.title }}</h3>
-        
+    <h3 class="activity-title">{{ item.title }}</h3>
+
       <div class="activity-event">
         {{ item.event }}
       </div>
@@ -45,7 +45,7 @@ nav_order: 3
 
   {% for item in volunteering.list %}
     <article class="activity-entry">
-      <h3>{{ item.title }}</h3>
+    <h3 class="activity-title">{{ item.title }}</h3>
 
       <div class="activity-event">
         {{ item.organization }}
