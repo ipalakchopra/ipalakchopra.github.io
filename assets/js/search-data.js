@@ -21,7 +21,7 @@ ninja.data = [{
           description: "",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/activities/";
+            window.location.href = "/activity/";
           },
         },{id: "nav-cv",
           title: "cv",
