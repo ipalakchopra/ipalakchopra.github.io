@@ -1,0 +1,27 @@
+- name: "Design and Engineering of Computing Systems"
+  code: "CS 744"
+  semester: "Autumn"
+  year: 2026
+  url: "https://www.cse.iitb.ac.in/~puru/courses/autumn2026/index.html"
+  link_label: "Course page"
+
+- name: "Network Security"
+  code: "CS 6008"
+  semester: "Autumn"
+  year: 2026
+
+- name: "Computer Networks"
+  code: "CS 224"
+  semester: "Spring"
+  year: 2026
+
+- name: "Web Security"
+  code: "CS 6003"
+  semester: "Spring"
+  year: 2026
+
+- name: "Communication Skills"
+  code: "CS 899"
+  semester: "Spring"
+  year: 2026
+
