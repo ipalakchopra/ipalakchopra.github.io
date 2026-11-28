@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Activities
-permalink: /activities/
+permalink: /activity/
 nav: true
 nav_order: 3
 ---
