@@ -13,6 +13,13 @@ list:
     url: "https://www.cse.iitb.ac.in/~risc/2025/"
     link_label: "Site"
 
+  - title: "A Secure File Encapsulation System for File Sharing in the Absence of a Trusted Channel"
+    event: "IEEE DELCON 2024"
+    date: 2024-11
+    description: "Presented my B.Tech. thesis paper."
+    url: "https://ieeexplore.ieee.org/document/10866565"
+    link_label: "Paper"
+
   - title: "FOSS-based SOC"
     event: "Trust Summit 2024"
     date: 2024-10
@@ -21,7 +28,7 @@ list:
     link_label: "Article"
 
   - title: "Network Intrusion Detection System using ELK and Suricata"
-    event: "FOSSMeet 2024"
+    event: "FOSSMeet 2024, NIT Calicut"
     date: 2024-03
     description: "Presented a working NIDS using ELK and Suricata. Discusses commonly used open-source tools in SOC infrastructures."
     url: "https://nitc.ac.in/news-and-events/nit-calicut-hosts-the-17th-edition-of-fossmeet"

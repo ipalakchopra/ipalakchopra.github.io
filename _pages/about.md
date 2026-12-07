@@ -27,7 +27,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hello, I am a PhD scholar at IIT Bombay's CSE department, working under guidance of [Prof. Devashish Gosain](https://www.devashishgosain.com/).
+Hello, I am a PhD scholar at [IIT Bombay's CSE department](https://www.cse.iitb.ac.in/), working with [Prof. Devashish Gosain](https://www.devashishgosain.com/).
 My work focusses on analysis and measurements across web privacy and anonymity networks like Tor. 
 
 I have previously worked on autonomous security solutions, open-source SIEM tools and LLM application security, under the guidance of [Prof. G. Sivakumar](https://www.cse.iitb.ac.in/~siva/).
