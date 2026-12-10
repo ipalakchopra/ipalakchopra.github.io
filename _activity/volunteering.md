@@ -11,7 +11,7 @@ list:
   - title: "Volunteer"
     organization: "Ethereum Cypherpunk Congress Mumbai"
     date: 2026-11
-    description: "Didn't do much volunteering work to be honest."
+    description: "Didn't do much volunteering work to be honest but met Harry Halpin!"
     url: "https://congress.web3privacy.info/"
     link_label: "Site"
 ---
